@@ -144,6 +144,9 @@ chmod -x %{rvm_dir}/hooks/after_use_textmate || :
 %attr(0644, root, root) %{rvm_dir}/hooks/after_use_textmate
 
 %changelog
+* Fri Dec 25 2026 Miguel Negrón <manegron@redborder.com>
+- Add the mail gem to the global gemset for the mail filter of redborder-mailgateway
+
 * Wed Nov 25 2026 Miguel Negrón <manegron@redborder.com>
 - Do not ship /usr/lib/.build-id links: they conflict with cinc-workstation (same precompiled nokogiri)
 

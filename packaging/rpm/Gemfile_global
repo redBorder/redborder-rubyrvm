@@ -31,5 +31,7 @@ gem 'prettyprint', '=0.0.1'
 gem 'redborder-consul-connector', '=0.0.6'
 # Bundled with ruby 2.7, not with ruby >= 3.0 (redborder-cli: lib/memcached.rb)
 gem 'net-telnet', '=0.2.0'
+# Mail filter of redborder-mailgateway (rb_mail_dissection)
+gem 'mail', '=2.9.1'
 # rb_backup_node.rb
 gem 'colorize', '=0.7.3'
