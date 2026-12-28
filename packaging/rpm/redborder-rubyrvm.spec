@@ -144,6 +144,9 @@ chmod -x %{rvm_dir}/hooks/after_use_textmate || :
 %attr(0644, root, root) %{rvm_dir}/hooks/after_use_textmate
 
 %changelog
+* Mon Dec 28 2026 Miguel Negrón <manegron@redborder.com>
+- Add the redis gem to the web gemset for the threat intelligence indicators of the webui
+
 * Fri Dec 25 2026 Miguel Negrón <manegron@redborder.com>
 - Add the mail gem to the global gemset for the mail filter of redborder-mailgateway
 
